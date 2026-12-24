@@ -296,5 +296,16 @@
 "On the day": "Am Tag selbst",
 "The day before": "Am Tag davor",
 "A week before": "Eine Woche davor",
-"General": "Allgemein"
+"General": "Allgemein",
+"Planned: {list}": "Geplant: {list}",
+"New entry": "Neuer Eintrag",
+"Edit entry": "Eintrag bearbeiten",
+"Notes and plans": "Notizen und Pläne",
+"{done} of {n} done": "{done} von {n} erledigt",
+"What do you want to do on your day?": "Was möchtest du an deinem Tag machen?",
+"What do you want to do for {name}?": "Was möchtest du für {name} machen?",
+"Add something": "Etwas hinzufügen",
+"Earlier": "Früher",
+"A gift idea, a cake, a call…": "Eine Geschenkidee, ein Kuchen, ein Anruf…",
+"Each line becomes its own entry.": "Jede Zeile wird ein eigener Eintrag."
 }
