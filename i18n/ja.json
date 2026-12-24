@@ -296,5 +296,16 @@
 "On the day": "当日",
 "The day before": "前日",
 "A week before": "1週間前",
-"General": "一般"
+"General": "一般",
+"Planned: {list}": "予定：{list}",
+"New entry": "新しいメモ",
+"Edit entry": "メモを編集",
+"Notes and plans": "メモと計画",
+"{done} of {n} done": "{n}件中{done}件完了",
+"What do you want to do on your day?": "自分の日に何をしたいですか？",
+"What do you want to do for {name}?": "{name}さんのために何をしたいですか？",
+"Add something": "追加する",
+"Earlier": "これまで",
+"A gift idea, a cake, a call…": "プレゼントの案、ケーキ、電話…",
+"Each line becomes its own entry.": "1行が1つのメモになります。"
 }
