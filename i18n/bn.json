@@ -296,5 +296,16 @@
 "On the day": "সেদিন",
 "The day before": "আগের দিন",
 "A week before": "এক সপ্তাহ আগে",
-"General": "সাধারণ"
+"General": "সাধারণ",
+"Planned: {list}": "পরিকল্পনা: {list}",
+"New entry": "নতুন নোট",
+"Edit entry": "নোট সম্পাদনা",
+"Notes and plans": "নোট ও পরিকল্পনা",
+"{done} of {n} done": "{n}টির মধ্যে {done}টি হয়েছে",
+"What do you want to do on your day?": "নিজের দিনে কী করতে চান?",
+"What do you want to do for {name}?": "{name}-এর জন্য কী করতে চান?",
+"Add something": "কিছু যোগ করুন",
+"Earlier": "আগের",
+"A gift idea, a cake, a call…": "উপহারের ভাবনা, কেক, একটি ফোন…",
+"Each line becomes its own entry.": "প্রতিটি লাইন আলাদা নোট হবে।"
 }
