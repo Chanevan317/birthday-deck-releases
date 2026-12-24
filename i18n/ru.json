@@ -307,5 +307,6 @@
 "Add something": "Добавить",
 "Earlier": "Раньше",
 "A gift idea, a cake, a call…": "Идея подарка, торт, звонок…",
-"Each line becomes its own entry.": "Каждая строка станет отдельной записью."
+"Each line becomes its own entry.": "Каждая строка станет отдельной записью.",
+"Still to do: {n}": "Осталось сделать: {n}"
 }
