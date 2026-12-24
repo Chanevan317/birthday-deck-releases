@@ -296,5 +296,16 @@
 "On the day": "Di harinya",
 "The day before": "Sehari sebelumnya",
 "A week before": "Seminggu sebelumnya",
-"General": "Umum"
+"General": "Umum",
+"Planned: {list}": "Rencana: {list}",
+"New entry": "Catatan baru",
+"Edit entry": "Edit catatan",
+"Notes and plans": "Catatan dan rencana",
+"{done} of {n} done": "{done} dari {n} selesai",
+"What do you want to do on your day?": "Apa yang ingin kamu lakukan di harimu?",
+"What do you want to do for {name}?": "Apa yang ingin kamu lakukan untuk {name}?",
+"Add something": "Tambahkan sesuatu",
+"Earlier": "Sebelumnya",
+"A gift idea, a cake, a call…": "Ide hadiah, kue, telepon…",
+"Each line becomes its own entry.": "Setiap baris menjadi catatan sendiri."
 }
