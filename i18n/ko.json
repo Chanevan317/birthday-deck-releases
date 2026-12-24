@@ -296,5 +296,16 @@
 "On the day": "당일",
 "The day before": "하루 전",
 "A week before": "일주일 전",
-"General": "일반"
+"General": "일반",
+"Planned: {list}": "계획: {list}",
+"New entry": "새 메모",
+"Edit entry": "메모 편집",
+"Notes and plans": "메모와 계획",
+"{done} of {n} done": "{n}개 중 {done}개 완료",
+"What do you want to do on your day?": "나의 날에 무엇을 하고 싶나요?",
+"What do you want to do for {name}?": "{name}님을 위해 무엇을 하고 싶나요?",
+"Add something": "추가하기",
+"Earlier": "이전",
+"A gift idea, a cake, a call…": "선물 아이디어, 케이크, 전화…",
+"Each line becomes its own entry.": "한 줄이 메모 하나가 돼요."
 }
