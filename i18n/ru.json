@@ -296,5 +296,16 @@
 "On the day": "В тот же день",
 "The day before": "За день",
 "A week before": "За неделю",
-"General": "Основные"
+"General": "Основные",
+"Planned: {list}": "Запланировано: {list}",
+"New entry": "Новая запись",
+"Edit entry": "Изменить запись",
+"Notes and plans": "Заметки и планы",
+"{done} of {n} done": "Сделано: {done} из {n}",
+"What do you want to do on your day?": "Что вы хотите сделать в свой день?",
+"What do you want to do for {name}?": "Что вы хотите сделать? {name}",
+"Add something": "Добавить",
+"Earlier": "Раньше",
+"A gift idea, a cake, a call…": "Идея подарка, торт, звонок…",
+"Each line becomes its own entry.": "Каждая строка станет отдельной записью."
 }
