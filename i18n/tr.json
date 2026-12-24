@@ -296,5 +296,16 @@
 "On the day": "O gün",
 "The day before": "Bir gün önce",
 "A week before": "Bir hafta önce",
-"General": "Genel"
+"General": "Genel",
+"Planned: {list}": "Planlanan: {list}",
+"New entry": "Yeni not",
+"Edit entry": "Notu düzenle",
+"Notes and plans": "Notlar ve planlar",
+"{done} of {n} done": "{n} nottan {done} tamam",
+"What do you want to do on your day?": "Kendi gününde ne yapmak istersin?",
+"What do you want to do for {name}?": "{name} için ne yapmak istersin?",
+"Add something": "Bir şey ekle",
+"Earlier": "Önceki",
+"A gift idea, a cake, a call…": "Hediye fikri, pasta, bir telefon…",
+"Each line becomes its own entry.": "Her satır ayrı bir not olur."
 }
