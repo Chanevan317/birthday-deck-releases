@@ -296,5 +296,16 @@
 "On the day": "Siku yenyewe",
 "The day before": "Siku moja kabla",
 "A week before": "Wiki moja kabla",
-"General": "Jumla"
+"General": "Jumla",
+"Planned: {list}": "Imepangwa: {list}",
+"New entry": "Dokezo jipya",
+"Edit entry": "Hariri dokezo",
+"Notes and plans": "Madokezo na mipango",
+"{done} of {n} done": "{done} kati ya {n} tayari",
+"What do you want to do on your day?": "Unataka kufanya nini siku yako?",
+"What do you want to do for {name}?": "Unataka kufanya nini kwa {name}?",
+"Add something": "Ongeza kitu",
+"Earlier": "Awali",
+"A gift idea, a cake, a call…": "Wazo la zawadi, keki, simu…",
+"Each line becomes its own entry.": "Kila mstari unakuwa dokezo lake."
 }
