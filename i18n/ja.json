@@ -307,5 +307,6 @@
 "Add something": "追加する",
 "Earlier": "これまで",
 "A gift idea, a cake, a call…": "プレゼントの案、ケーキ、電話…",
-"Each line becomes its own entry.": "1行が1つのメモになります。"
+"Each line becomes its own entry.": "1行が1つのメモになります。",
+"Still to do: {n}": "残り：{n}件"
 }
