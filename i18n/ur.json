@@ -296,5 +296,16 @@
 "On the day": "اسی دن",
 "The day before": "ایک دن پہلے",
 "A week before": "ایک ہفتہ پہلے",
-"General": "عمومی"
+"General": "عمومی",
+"Planned: {list}": "منصوبہ: {list}",
+"New entry": "نیا نوٹ",
+"Edit entry": "نوٹ میں ترمیم",
+"Notes and plans": "نوٹس اور منصوبے",
+"{done} of {n} done": "{n} میں سے {done} مکمل",
+"What do you want to do on your day?": "اپنے دن پر کیا کرنا چاہتے ہیں؟",
+"What do you want to do for {name}?": "{name} کے لیے کیا کرنا چاہتے ہیں؟",
+"Add something": "کچھ شامل کریں",
+"Earlier": "پہلے کے",
+"A gift idea, a cake, a call…": "تحفے کا خیال، کیک، ایک کال…",
+"Each line becomes its own entry.": "ہر سطر ایک الگ نوٹ بنتی ہے۔"
 }
