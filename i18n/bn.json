@@ -307,5 +307,6 @@
 "Add something": "কিছু যোগ করুন",
 "Earlier": "আগের",
 "A gift idea, a cake, a call…": "উপহারের ভাবনা, কেক, একটি ফোন…",
-"Each line becomes its own entry.": "প্রতিটি লাইন আলাদা নোট হবে।"
+"Each line becomes its own entry.": "প্রতিটি লাইন আলাদা নোট হবে।",
+"Still to do: {n}": "বাকি আছে: {n}"
 }
