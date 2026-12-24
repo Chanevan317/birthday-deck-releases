@@ -296,5 +296,16 @@
 "On the day": "Đúng ngày",
 "The day before": "Trước một ngày",
 "A week before": "Trước một tuần",
-"General": "Chung"
+"General": "Chung",
+"Planned: {list}": "Đã định: {list}",
+"New entry": "Ghi chú mới",
+"Edit entry": "Sửa ghi chú",
+"Notes and plans": "Ghi chú và dự định",
+"{done} of {n} done": "Xong {done} trên {n}",
+"What do you want to do on your day?": "Bạn muốn làm gì vào ngày của mình?",
+"What do you want to do for {name}?": "Bạn muốn làm gì cho {name}?",
+"Add something": "Thêm điều gì đó",
+"Earlier": "Trước đây",
+"A gift idea, a cake, a call…": "Ý tưởng quà, bánh kem, cuộc gọi…",
+"Each line becomes its own entry.": "Mỗi dòng thành một ghi chú riêng."
 }
