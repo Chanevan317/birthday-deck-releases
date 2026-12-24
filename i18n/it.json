@@ -296,5 +296,16 @@
 "On the day": "Il giorno stesso",
 "The day before": "Il giorno prima",
 "A week before": "Una settimana prima",
-"General": "Generali"
+"General": "Generali",
+"Planned: {list}": "In programma: {list}",
+"New entry": "Nuova nota",
+"Edit entry": "Modifica nota",
+"Notes and plans": "Note e idee",
+"{done} of {n} done": "{done} di {n} fatte",
+"What do you want to do on your day?": "Cosa vuoi fare nel tuo giorno?",
+"What do you want to do for {name}?": "Cosa vuoi fare per {name}?",
+"Add something": "Aggiungi qualcosa",
+"Earlier": "Prima",
+"A gift idea, a cake, a call…": "Un'idea regalo, una torta, una telefonata…",
+"Each line becomes its own entry.": "Ogni riga diventa una nota a sé."
 }
