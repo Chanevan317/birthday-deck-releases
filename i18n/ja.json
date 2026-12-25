@@ -319,5 +319,11 @@
 "You get a notification when it is done.": "完了すると通知が届きます。",
 "Install": "インストール",
 "All your birthdays stay.": "誕生日はすべてそのまま残ります。",
-"{n} %": "{n} %"
+"{n} %": "{n} %",
+"Recently deleted": "最近削除した項目",
+"Kept for {n} days": "{n}日間保存されます",
+"Nobody here. Whoever you delete can be brought back from this page.": "ここには誰もいません。削除した人はこのページから元に戻せます。",
+"Delete for good": "完全に削除",
+"1 day left": "残り1日",
+"{n} days left": "残り{n}日"
 }

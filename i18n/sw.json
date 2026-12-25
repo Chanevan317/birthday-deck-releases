@@ -319,5 +319,11 @@
 "You get a notification when it is done.": "Utapata arifa utakapokamilika.",
 "Install": "Sakinisha",
 "All your birthdays stay.": "Siku zako zote za kuzaliwa zinabaki.",
-"{n} %": "{n} %"
+"{n} %": "{n} %",
+"Recently deleted": "Waliofutwa karibuni",
+"Kept for {n} days": "Huhifadhiwa kwa siku {n}",
+"Nobody here. Whoever you delete can be brought back from this page.": "Hakuna mtu hapa. Unaweza kumrejesha yeyote utakayemfuta kutoka ukurasa huu.",
+"Delete for good": "Futa kabisa",
+"1 day left": "Imebaki siku 1",
+"{n} days left": "Zimebaki siku {n}"
 }

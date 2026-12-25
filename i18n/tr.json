@@ -319,5 +319,11 @@
 "You get a notification when it is done.": "Bittiğinde bir bildirim alırsın.",
 "Install": "Yükle",
 "All your birthdays stay.": "Tüm doğum günlerin korunur.",
-"{n} %": "%{n}"
+"{n} %": "%{n}",
+"Recently deleted": "Son silinenler",
+"Kept for {n} days": "{n} gün saklanır",
+"Nobody here. Whoever you delete can be brought back from this page.": "Burada kimse yok. Sildiğin kişileri bu sayfadan geri getirebilirsin.",
+"Delete for good": "Kalıcı olarak sil",
+"1 day left": "1 gün kaldı",
+"{n} days left": "{n} gün kaldı"
 }

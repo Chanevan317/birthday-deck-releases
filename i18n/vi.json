@@ -319,5 +319,11 @@
 "You get a notification when it is done.": "Bạn sẽ nhận được thông báo khi tải xong.",
 "Install": "Cài đặt",
 "All your birthdays stay.": "Mọi ngày sinh nhật của bạn vẫn còn.",
-"{n} %": "{n} %"
+"{n} %": "{n} %",
+"Recently deleted": "Đã xóa gần đây",
+"Kept for {n} days": "Được giữ trong {n} ngày",
+"Nobody here. Whoever you delete can be brought back from this page.": "Không có ai ở đây. Bạn có thể khôi phục người đã xóa từ trang này.",
+"Delete for good": "Xóa vĩnh viễn",
+"1 day left": "Còn 1 ngày",
+"{n} days left": "Còn {n} ngày"
 }

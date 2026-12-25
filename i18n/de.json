@@ -319,5 +319,11 @@
 "You get a notification when it is done.": "Du bekommst eine Mitteilung, wenn er fertig ist.",
 "Install": "Installieren",
 "All your birthdays stay.": "Alle deine Geburtstage bleiben erhalten.",
-"{n} %": "{n} %"
+"{n} %": "{n} %",
+"Recently deleted": "Zuletzt gelöscht",
+"Kept for {n} days": "Werden {n} Tage aufbewahrt",
+"Nobody here. Whoever you delete can be brought back from this page.": "Niemand hier. Wen du löschst, kannst du auf dieser Seite zurückholen.",
+"Delete for good": "Endgültig löschen",
+"1 day left": "Noch 1 Tag",
+"{n} days left": "Noch {n} Tage"
 }

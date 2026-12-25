@@ -319,5 +319,11 @@
 "You get a notification when it is done.": "مکمل ہونے پر آپ کو اطلاع ملے گی۔",
 "Install": "انسٹال کریں",
 "All your birthdays stay.": "آپ کی تمام سالگرہیں محفوظ رہیں گی۔",
-"{n} %": "{n} %"
+"{n} %": "{n} %",
+"Recently deleted": "حال ہی میں حذف شدہ",
+"Kept for {n} days": "{n} دن تک رکھے جاتے ہیں",
+"Nobody here. Whoever you delete can be brought back from this page.": "یہاں کوئی نہیں۔ جسے آپ حذف کریں گے، اسے اس صفحے سے واپس لا سکتے ہیں۔",
+"Delete for good": "ہمیشہ کے لیے حذف کریں",
+"1 day left": "1 دن باقی",
+"{n} days left": "{n} دن باقی"
 }

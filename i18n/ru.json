@@ -319,5 +319,11 @@
 "You get a notification when it is done.": "Вы получите уведомление, когда она закончится.",
 "Install": "Установить",
 "All your birthdays stay.": "Все дни рождения сохранятся.",
-"{n} %": "{n} %"
+"{n} %": "{n} %",
+"Recently deleted": "Недавно удалённые",
+"Kept for {n} days": "Хранятся {n} дн.",
+"Nobody here. Whoever you delete can be brought back from this page.": "Здесь никого нет. Тех, кого вы удалите, можно вернуть с этой страницы.",
+"Delete for good": "Удалить навсегда",
+"1 day left": "Остался 1 день",
+"{n} days left": "Осталось {n} дн."
 }

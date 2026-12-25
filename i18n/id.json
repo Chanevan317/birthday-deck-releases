@@ -319,5 +319,11 @@
 "You get a notification when it is done.": "Anda akan mendapat notifikasi saat selesai.",
 "Install": "Pasang",
 "All your birthdays stay.": "Semua ulang tahun Anda tetap ada.",
-"{n} %": "{n} %"
+"{n} %": "{n} %",
+"Recently deleted": "Baru dihapus",
+"Kept for {n} days": "Disimpan selama {n} hari",
+"Nobody here. Whoever you delete can be brought back from this page.": "Tidak ada siapa pun. Orang yang Anda hapus bisa dikembalikan dari halaman ini.",
+"Delete for good": "Hapus selamanya",
+"1 day left": "Sisa 1 hari",
+"{n} days left": "Sisa {n} hari"
 }
