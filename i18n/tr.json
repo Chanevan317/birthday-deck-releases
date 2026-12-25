@@ -307,5 +307,17 @@
 "Earlier": "Önceki",
 "A gift idea, a cake, a call…": "Hediye fikri, pasta, bir telefon…",
 "Each line becomes its own entry.": "Her satır ayrı bir not olur.",
-"Still to do: {n}": "Yapılacak: {n}"
+"Still to do: {n}": "Yapılacak: {n}",
+"Birthday Deck {version} is ready to install": "Birthday Deck {version} yüklenmeye hazır",
+"Tap to install it.": "Yüklemek için dokun.",
+"App updates": "Uygulama güncellemeleri",
+"Ready to install": "Yüklenmeye hazır",
+"You have {version}": "Sendeki sürüm: {version}",
+"What’s new": "Yenilikler",
+"Waiting for a connection…": "Bağlantı bekleniyor…",
+"You can leave this page, the download goes on.": "Bu sayfadan ayrılabilirsin, indirme devam eder.",
+"You get a notification when it is done.": "Bittiğinde bir bildirim alırsın.",
+"Install": "Yükle",
+"All your birthdays stay.": "Tüm doğum günlerin korunur.",
+"{n} %": "%{n}"
 }

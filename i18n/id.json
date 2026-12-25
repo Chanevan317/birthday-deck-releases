@@ -307,5 +307,17 @@
 "Earlier": "Sebelumnya",
 "A gift idea, a cake, a call…": "Ide hadiah, kue, telepon…",
 "Each line becomes its own entry.": "Setiap baris menjadi catatan sendiri.",
-"Still to do: {n}": "Belum selesai: {n}"
+"Still to do: {n}": "Belum selesai: {n}",
+"Birthday Deck {version} is ready to install": "Birthday Deck {version} siap dipasang",
+"Tap to install it.": "Ketuk untuk memasangnya.",
+"App updates": "Pembaruan aplikasi",
+"Ready to install": "Siap dipasang",
+"You have {version}": "Versi Anda {version}",
+"What’s new": "Yang baru",
+"Waiting for a connection…": "Menunggu koneksi…",
+"You can leave this page, the download goes on.": "Anda bisa meninggalkan halaman ini, unduhan tetap berjalan.",
+"You get a notification when it is done.": "Anda akan mendapat notifikasi saat selesai.",
+"Install": "Pasang",
+"All your birthdays stay.": "Semua ulang tahun Anda tetap ada.",
+"{n} %": "{n} %"
 }

@@ -307,5 +307,17 @@
 "Earlier": "これまで",
 "A gift idea, a cake, a call…": "プレゼントの案、ケーキ、電話…",
 "Each line becomes its own entry.": "1行が1つのメモになります。",
-"Still to do: {n}": "残り：{n}件"
+"Still to do: {n}": "残り：{n}件",
+"Birthday Deck {version} is ready to install": "Birthday Deck {version} をインストールできます",
+"Tap to install it.": "タップしてインストール。",
+"App updates": "アプリの更新",
+"Ready to install": "インストールできます",
+"You have {version}": "現在のバージョン: {version}",
+"What’s new": "新機能",
+"Waiting for a connection…": "接続を待っています…",
+"You can leave this page, the download goes on.": "このページを離れても、ダウンロードは続きます。",
+"You get a notification when it is done.": "完了すると通知が届きます。",
+"Install": "インストール",
+"All your birthdays stay.": "誕生日はすべてそのまま残ります。",
+"{n} %": "{n} %"
 }

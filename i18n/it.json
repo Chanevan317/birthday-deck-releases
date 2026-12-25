@@ -307,5 +307,17 @@
 "Earlier": "Prima",
 "A gift idea, a cake, a call…": "Un'idea regalo, una torta, una telefonata…",
 "Each line becomes its own entry.": "Ogni riga diventa una nota a sé.",
-"Still to do: {n}": "Da fare: {n}"
+"Still to do: {n}": "Da fare: {n}",
+"Birthday Deck {version} is ready to install": "Birthday Deck {version} è pronto da installare",
+"Tap to install it.": "Tocca per installarlo.",
+"App updates": "Aggiornamenti dell’app",
+"Ready to install": "Pronto da installare",
+"You have {version}": "Hai la {version}",
+"What’s new": "Novità",
+"Waiting for a connection…": "In attesa di una connessione…",
+"You can leave this page, the download goes on.": "Puoi lasciare questa pagina, il download continua.",
+"You get a notification when it is done.": "Riceverai una notifica quando sarà finito.",
+"Install": "Installa",
+"All your birthdays stay.": "Tutti i tuoi compleanni restano.",
+"{n} %": "{n} %"
 }

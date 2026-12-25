@@ -307,5 +307,17 @@
 "Earlier": "আগের",
 "A gift idea, a cake, a call…": "উপহারের ভাবনা, কেক, একটি ফোন…",
 "Each line becomes its own entry.": "প্রতিটি লাইন আলাদা নোট হবে।",
-"Still to do: {n}": "বাকি আছে: {n}"
+"Still to do: {n}": "বাকি আছে: {n}",
+"Birthday Deck {version} is ready to install": "Birthday Deck {version} ইনস্টলের জন্য প্রস্তুত",
+"Tap to install it.": "ইনস্টল করতে ট্যাপ করুন।",
+"App updates": "অ্যাপের আপডেট",
+"Ready to install": "ইনস্টলের জন্য প্রস্তুত",
+"You have {version}": "আপনার আছে {version}",
+"What’s new": "নতুন কী আছে",
+"Waiting for a connection…": "সংযোগের অপেক্ষায়…",
+"You can leave this page, the download goes on.": "আপনি এই পাতা ছেড়ে যেতে পারেন, ডাউনলোড চলতে থাকবে।",
+"You get a notification when it is done.": "শেষ হলে একটি বিজ্ঞপ্তি পাবেন।",
+"Install": "ইনস্টল করুন",
+"All your birthdays stay.": "আপনার সব জন্মদিন থেকে যাবে।",
+"{n} %": "{n} %"
 }

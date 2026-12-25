@@ -307,5 +307,17 @@
 "Earlier": "Awali",
 "A gift idea, a cake, a call…": "Wazo la zawadi, keki, simu…",
 "Each line becomes its own entry.": "Kila mstari unakuwa dokezo lake.",
-"Still to do: {n}": "Bado kufanywa: {n}"
+"Still to do: {n}": "Bado kufanywa: {n}",
+"Birthday Deck {version} is ready to install": "Birthday Deck {version} iko tayari kusakinishwa",
+"Tap to install it.": "Gusa ili kuisakinisha.",
+"App updates": "Masasisho ya programu",
+"Ready to install": "Iko tayari kusakinishwa",
+"You have {version}": "Una {version}",
+"What’s new": "Mapya",
+"Waiting for a connection…": "Inasubiri muunganisho…",
+"You can leave this page, the download goes on.": "Unaweza kuondoka kwenye ukurasa huu, upakuaji unaendelea.",
+"You get a notification when it is done.": "Utapata arifa utakapokamilika.",
+"Install": "Sakinisha",
+"All your birthdays stay.": "Siku zako zote za kuzaliwa zinabaki.",
+"{n} %": "{n} %"
 }

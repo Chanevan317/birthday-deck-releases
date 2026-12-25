@@ -307,5 +307,17 @@
 "Earlier": "Раньше",
 "A gift idea, a cake, a call…": "Идея подарка, торт, звонок…",
 "Each line becomes its own entry.": "Каждая строка станет отдельной записью.",
-"Still to do: {n}": "Осталось сделать: {n}"
+"Still to do: {n}": "Осталось сделать: {n}",
+"Birthday Deck {version} is ready to install": "Birthday Deck {version} готов к установке",
+"Tap to install it.": "Нажмите, чтобы установить.",
+"App updates": "Обновления приложения",
+"Ready to install": "Готово к установке",
+"You have {version}": "У вас {version}",
+"What’s new": "Что нового",
+"Waiting for a connection…": "Ожидание подключения…",
+"You can leave this page, the download goes on.": "Можно уйти с этой страницы, загрузка продолжится.",
+"You get a notification when it is done.": "Вы получите уведомление, когда она закончится.",
+"Install": "Установить",
+"All your birthdays stay.": "Все дни рождения сохранятся.",
+"{n} %": "{n} %"
 }
